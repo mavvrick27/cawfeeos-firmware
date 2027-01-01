@@ -1,0 +1,7 @@
+{
+  "version": "1.5.2",
+  "url": "https://raw.githubusercontent.com/mavvrick27/cawfeeos-firmware/main/firmware/cawfeeOS_1.5.2.bin",
+  "size": 1845312,
+  "md5": "64a07a470a60014ed7589adfa0ce90df",
+  "notes": "Adds upright and inverted AeroPress brewing and a Coffee Dose shortcut in Scale mode for Espresso and Pour Over. Fixes Pour Over web deletion and ignores Next held at startup."
+}
